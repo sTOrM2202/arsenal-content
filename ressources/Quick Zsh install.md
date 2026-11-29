@@ -8,7 +8,7 @@ draft: false
 
 ![OMZ](./images/omz.png)
 
-```bash
+```bash Installation one liner
 # Optionnel
 sudo apt install curl
 # 1. Install ZSH
